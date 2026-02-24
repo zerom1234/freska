@@ -9,25 +9,25 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'AgriBou - Marché Agricole en Ligne',
+  title: 'FRESKA - Marché Agricole en Ligne',
   description: 'Achetez des produits agricoles frais directement des agriculteurs locaux',
   generator: 'v0.app',
   icons: {
     icon: [
       {
-        url: '/icon-light-32x32.png',
+        url: 'https://f003.backblazeb2.com/file/chibizone-videos/Gemini_Generated_Image_o1qv68o1qv68o1qvd.png',
         media: '(prefers-color-scheme: light)',
       },
       {
-        url: '/icon-dark-32x32.png',
+        url: 'https://f003.backblazeb2.com/file/chibizone-videos/Gemini_Generated_Image_o1qv68o1qv68o1qvd.png',
         media: '(prefers-color-scheme: dark)',
       },
       {
-        url: '/icon.svg',
+        url: 'https://f003.backblazeb2.com/file/chibizone-videos/Gemini_Generated_Image_o1qv68o1qv68o1qvd.png',
         type: 'image/svg+xml',
       },
     ],
-    apple: '/apple-icon.png',
+    apple: 'https://f003.backblazeb2.com/file/chibizone-videos/Gemini_Generated_Image_o1qv68o1qv68o1qvd.png',
   },
 }
 
