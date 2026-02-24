@@ -11,7 +11,7 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] });
 export const metadata: Metadata = {
   title: 'FRESKA - Marché Agricole en Ligne',
   description: 'Achetez des produits agricoles frais directement des agriculteurs locaux',
-  generator: 'v0.app',
+  generator: '',
   icons: {
     icon: [
       {
