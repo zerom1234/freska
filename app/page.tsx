@@ -4,7 +4,7 @@ import { Header } from '@/components/header';
 import { Leaf, Users, TrendingUp } from 'lucide-react';
 
 export const metadata = {
-  title: 'AgriBou - Marché agricole en ligne',
+  title: 'FRESKA - Marché agricole en ligne',
   description: 'Achetez des produits agricoles frais directement des agriculteurs locaux',
 };
 
